@@ -1,6 +1,6 @@
 {% set provider = "restapi" %}
 {% set goname = "github.com/Mastercard/terraform-provider-"+provider.lower() %}
-{% set version = "3.0.0" %}
+{% set version = "3.0.1" %}
 
 {% set name = goname.split('/')[-1] %}
 
@@ -13,7 +13,7 @@ package:
 
 source:
   url: https://{{ goname }}/archive/v{{ version }}.tar.gz
-  sha256: 88b36390cb372b60aa58ed09c86dce567d5aed7bc1c1c505449da7ef96d272e1
+  sha256: df0ae1cfc9645ff6b8b03926388fb922c256dced87493d3d9dec1647f2a7862c
 
 build:
   number: 0
